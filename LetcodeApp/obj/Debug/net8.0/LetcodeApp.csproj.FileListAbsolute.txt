@@ -1,0 +1,4 @@
+/Users/mac/Documents/letcode/LetcodeApp/obj/Debug/net8.0/LetcodeApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/Documents/letcode/LetcodeApp/obj/Debug/net8.0/LetcodeApp.AssemblyInfoInputs.cache
+/Users/mac/Documents/letcode/LetcodeApp/obj/Debug/net8.0/LetcodeApp.AssemblyInfo.cs
+/Users/mac/Documents/letcode/LetcodeApp/obj/Debug/net8.0/LetcodeApp.csproj.CoreCompileInputs.cache
